@@ -62,7 +62,7 @@ sources:
         columns:
           - name: LocationID
             description: "Primární klíč zóny"
-          - name: Borough
+          - name: Brough
             description: "Městská čtvrť (Manhattan, Brooklyn, Queens, Bronx, Staten Island, EWR)"
           - name: Zone
             description: "Název konkrétní lokality"
